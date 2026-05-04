@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meshbot Remote</string>
+    <string name="notification_channel_name">Remote link</string>
+    <string name="notification_text">Connecting to meshbot…</string>
+    <string name="status_idle">Idle</string>
+</resources>
