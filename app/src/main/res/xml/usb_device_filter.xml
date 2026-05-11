@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Matches common USB serial chips used in Meshtastic hardware -->
+<resources>
+    <!-- FTDI FT232 -->
+    <usb-device vendor-id="0x0403" />
+    <!-- Silicon Labs CP210x -->
+    <usb-device vendor-id="0x10C4" />
+    <!-- WCH CH340/CH341 -->
+    <usb-device vendor-id="0x1A86" />
+    <!-- CDC-ACM (generic, nRF52 DK, etc.) -->
+    <usb-device class="0x02" subclass="0x02" protocol="0x01" />
+</resources>

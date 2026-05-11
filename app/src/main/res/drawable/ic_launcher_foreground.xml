@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Launcher foreground. Safe zone: 66dp circle centered at (54,54).
+  Triangle circumcenter at (54,58), circumradius 25 — all nodes at distance 25,
+  node radius 6, so max extent 31 < safe-zone radius 33.
+  Composition shifted 4dp below viewport center to leave room for arcs above.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glow behind lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E7A8A"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:pathData="M54,33 L32,71 M54,33 L76,71 M32,71 L76,71" />
+
+    <!-- Connection lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#26C6DA"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,33 L32,71 M54,33 L76,71 M32,71 L76,71" />
+
+    <!-- Outer arc glow -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1A7A8A"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M43,24 A13,10 0 0,1 65,24" />
+
+    <!-- Inner arc glow -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1A7A8A"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M47,29 A9,7 0 0,1 61,29" />
+
+    <!-- Outer arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80DEEA"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M43,24 A13,10 0 0,1 65,24" />
+
+    <!-- Inner arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80DEEA"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M47,29 A9,7 0 0,1 61,29" />
+
+    <!-- Node glow -->
+    <path android:fillColor="#1A6A7A"
+        android:pathData="M54,33 m-11,0 a11,11 0,1,0 22,0 a11,11 0,1,0 -22,0" />
+    <path android:fillColor="#1A6A7A"
+        android:pathData="M32,71 m-11,0 a11,11 0,1,0 22,0 a11,11 0,1,0 -22,0" />
+    <path android:fillColor="#1A6A7A"
+        android:pathData="M76,71 m-11,0 a11,11 0,1,0 22,0 a11,11 0,1,0 -22,0" />
+
+    <!-- Nodes -->
+    <path android:fillColor="#26C6DA"
+        android:pathData="M54,33 m-6,0 a6,6 0,1,0 12,0 a6,6 0,1,0 -12,0" />
+    <path android:fillColor="#26C6DA"
+        android:pathData="M32,71 m-6,0 a6,6 0,1,0 12,0 a6,6 0,1,0 -12,0" />
+    <path android:fillColor="#26C6DA"
+        android:pathData="M76,71 m-6,0 a6,6 0,1,0 12,0 a6,6 0,1,0 -12,0" />
+
+    <!-- Node highlights -->
+    <path android:fillColor="#B2EBF2"
+        android:pathData="M51,30 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0" />
+    <path android:fillColor="#B2EBF2"
+        android:pathData="M29,68 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0" />
+    <path android:fillColor="#B2EBF2"
+        android:pathData="M73,68 m-3,0 a3,3 0,1,0 6,0 a3,3 0,1,0 -6,0" />
+
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_400">#FF26C6DA</color>
+    <color name="teal_700">#FF0097A7</color>
+    <color name="surface">#FF1E1E1E</color>
+    <color name="background">#FF121212</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_muted">#99FFFFFF</color>
+    <color name="status_idle">#FF9E9E9E</color>
+    <color name="status_connecting">#FFFFA726</color>
+    <color name="status_connected">#FF66BB6A</color>
+    <color name="status_error">#FFEF5350</color>
+    <color name="console_io">#FFFFA726</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
